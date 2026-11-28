@@ -28,7 +28,7 @@ export async function migrate210() {
         "pf2e-thaum-vuln",
         "selectedImplements"
       );
-      if (selectedImplements.length !== 0) {
+      if (selectedImplements && selectedImplements.length !== 0) {
         let newImplements = selectedImplements;
         for (const implement in selectedImplements) {
           progress.update({
