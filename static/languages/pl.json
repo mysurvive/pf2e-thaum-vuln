@@ -2,28 +2,28 @@
   "pf2e-thaum-vuln": {
     "settings": {
       "EVAutomation": {
-        "name": "Użyj Automatyzacji Exploit Vulnerability",
-        "hint": "Jeśli zaznaczono, moduł automatycznie zaznaczy wszystkie ważne cele dla Śmiertelna Słabość, Subiektywne Podatności itp. na bieżącej scenie. Nie zaznaczaj, jeśli chcesz ręcznie aktualizować cele za pomocą makra forceEV. Możesz chcieć wyłączyć tę opcję, jeśli stosujesz efekty Wykorzystania Podatności inaczej niż opisano w RAW."
+        "name": "Automatyzuj Wykorzystanie Podatności",
+        "hint": "Moduł automatycznie oznaczy na bieżącej scenie wszystkie cele, na które działają Śmiertelna Słabość, Subiektywne Podatności i podobne zdolności. Wyłącz tę opcję, jeśli chcesz ręcznie aktualizować cele za pomocą makra forceEV lub stosujesz Wykorzystanie Podatności inaczej, niż przewidują zapisane zasady."
       },
       "mystifyNumbers": {
-        "name": "Mistyfikacja wartości Niepodatności, Odporności i Podatności",
-        "hint": "Jeśli zaznaczony, wyniki w oknie dialogowym podczas wykorzystywania podatności nie będą wyświetlane - pokazywany będzie tylko rodzaj obrażeń."
+        "name": "Ukryj wartości niewrażliwości, podatności i odporności",
+        "hint": "Po włączeniu tej opcji okno Wykorzystania Podatności pokaże tylko typy obrażeń, bez wartości liczbowych."
       },
       "esotericLoreModifier": {
         "name": "Modyfikator ST Wiedzy Ezoterycznej",
-        "hint": "Ustaw globalny modyfikator dla ST Wiedzy Ezoterycznej. Jeśli zostanie on zmieniony, zazwyczaj wynosi -2, aby Wiedza Ezoteryczna była zgodna z odpowiednią umiejętnością wiedzy dla celów Przywołania Wiedzy."
+        "hint": "Ustaw globalny modyfikator ST testów Wiedzy Ezoterycznej. Zwykle stosuje się −2, aby przy Przywołaniu Wiedzy obowiązywał taki sam ST jak dla odpowiedniej dziedziny wiedzy."
       },
       "enforceHeldImplement": {
-        "name": "Wymuś trzymanie Utensylium",
-        "hint": "Wymusza zasadę, że utensylium musi być trzymane w celu wykorzystania Exploit Vulnerability."
+        "name": "Wymagaj trzymania utensylium",
+        "hint": "Aby użyć Wykorzystania Podatności, trzeba trzymać w ręku utensylium."
       },
       "reactionCheckerHandlesAmulet": {
-        "hint": "Zezwól PF2e Reaction Checker na obsługę Powstrzymanie Amuletem.",
-        "name": "PF2e Reaction Checker obejmuje Amulet"
+        "hint": "Pozwól modułowi PF2e Reaction Checker obsługiwać reakcję Powstrzymanie Amuletem.",
+        "name": "Obsługa Amuletu przez PF2e Reaction Checker"
       },
       "dailiesHandlesTome": {
-        "hint": "Zezwolenie, aby PF2e Dailies obsługiwały codzienne wybory umiejętności do utensylium Księgi.",
-        "name": "PF2e Dailies obejmuje Tom"
+        "hint": "Pozwól modułowi PF2e Dailies obsługiwać codzienny wybór umiejętności zapewnianych przez Księgę.",
+        "name": "Obsługa Księgi przez PF2e Dailies"
       },
       "moduleHandles": {
         "amulet": "Moduł obsługuje Amulet",
@@ -31,57 +31,62 @@
         "chalice": "Moduł obsługuje Kielich",
         "lantern": "Moduł obsługuje Latarnię",
         "mirror": "Moduł obsługuje Lustro",
-        "regalia": "Moduł obsługuje Utensylia",
-        "tome": "Moduł obsługuje Tom",
+        "regalia": "Moduł obsługuje Insygnia",
+        "tome": "Moduł obsługuje Księgę",
         "wand": "Moduł obsługuje Różdżkę",
         "weapon": "Moduł obsługuje Broń",
-        "hint": "Jeśli prawda, moduł Exploit Vulnerability będzie obsługiwał efekty tego utensylium i zaleca się usuwanie utensylium wygenerowanych przez system. Jeśli fałsz, moduł Exploit Vulnerability nie będzie tworzył efektów dla tego utensylium podczas zarządzania i zaleca się używanie utensylium wygenerowanych przez system podczas zarządzania utensylium."
+        "hint": "Po włączeniu tej opcji moduł Exploit Vulnerability obsługuje efekty tego utensylium. Zalecamy wtedy usunięcie utensyliów wygenerowanych przez system. Po wyłączeniu opcji moduł nie tworzy efektów dla tego utensylium. W takim przypadku zalecamy korzystanie z utensyliów wygenerowanych przez system.",
+        "shield": "Moduł obsługuje Tarczę"
+      },
+      "esotericLoreCustomName": {
+        "name": "Własna nazwa Wiedzy Ezoterycznej",
+        "hint": "Nazwa używana, gdy moduł nie rozpozna żadnego z domyślnych wariantów nazwy Wiedzy Ezoterycznej. Przydaje się w tłumaczeniach."
       }
     },
     "notifications": {
       "warn": {
         "exploitVulnerability": {
-          "targetCount": "Wybierz jeden token Taumaturga i wyceluj w istotę.",
-          "noExploitVulnerability": "Ten aktor nie ma możliwości użycia Wykorzystania Podatności",
-          "noEsotericLoreSkill": "Ten aktor nie posiada umiejętności Wiedza Ezoteryczna (Esoteric Lore)",
-          "noMatchingDC": "Brak pasującego ST dla celu",
-          "noImplements": "Nie masz wybranych utensylium. Przejdź do zakładki ekwipunku na karcie postaci, kliknij zarządzaj utensylium i przypisz przedmioty do utensylium.",
-          "noHeldImplement": "Aby Wykorzystać Podatność, musisz posiadać jedno ze swoich utensylium."
+          "targetCount": "Zaznacz jeden token Taumaturga i wskaż jedną istotę jako cel.",
+          "noExploitVulnerability": "Ten aktor nie ma zdolności Wykorzystanie Podatności",
+          "noEsotericLoreSkill": "Ten aktor nie ma umiejętności Wiedza Ezoteryczna",
+          "noMatchingDC": "Nie znaleziono odpowiedniego ST dla celu",
+          "noImplements": "Nie wybrano utensyliów. Otwórz zakładkę ekwipunku na karcie postaci, kliknij „Zarządzaj utensyliami” i przypisz do nich przedmioty.",
+          "noHeldImplement": "Aby użyć Wykorzystania Podatności, musisz trzymać w ręku jedno ze swoich utensyliów."
         },
         "cursedEffigy": {
-          "noAbility": "Nie masz możliwości stworzenia Przeklętej Kukły",
-          "invalidTarget": "Wyceluj tylko w cel swojej zdolności Wykorzystanie Podatności, aby stworzyć Przeklętą Kukłę"
+          "noAbility": "Nie możesz stworzyć Przeklętej Kukły",
+          "invalidTarget": "Aby stworzyć Przeklętą Kukłę, wskaż wyłącznie cel Wykorzystania Podatności"
         },
         "forceEV": {
-          "invalidTargets": "Wybierz jeden token Taumaturga i wyceluj jedną lub więcej istot",
-          "eVNotActivated": "Wybrany token nie aktywował Wykorzystania Podatności"
+          "invalidTargets": "Zaznacz jeden token Taumaturga i wskaż jako cel co najmniej jedną istotę",
+          "eVNotActivated": "Zaznaczony token nie ma aktywnego Wykorzystania Podatności"
         },
         "shareWeakness": {
-          "noAbility": "Aktor nie ma możliwości do dzielenia się słabościami",
-          "invalidActorCount": "Wybierz tylko Taumaturga używając Współdzielenie Podatności i spróbuj ponownie.",
+          "noAbility": "Ten aktor nie ma zdolności Współdzielenie Podatności",
+          "invalidActorCount": "Zaznacz tylko Taumaturga używającego Współdzielenia Podatności i spróbuj ponownie.",
           "noActiveMW": "Aktor nie ma aktywnego efektu Śmiertelnej Słabości"
         },
         "twinWeakness": {
-          "invalidTargetCount": "Wybierz tylko jeden cel, przeciwko któremu użyjesz Bliźniaczej Podatności",
+          "invalidTargetCount": "Wskaż tylko jeden cel Bliźniaczej Podatności",
           "invalidTarget": "Cel Bliźniaczej Podatności musi być również celem Osobistej Antytezy lub Śmiertelnej Słabości",
-          "noValidEV": "Twój cel musi być pod wpływem Osobistej Antytezy lub Śmiertelnej Słabości, abyś mógł użyć Bliźniaczej Podatności"
+          "noValidEV": "Aby użyć Bliźniaczej Podatności, wybierz cel objęty działaniem Osobistej Antytezy lub Śmiertelnej Słabości"
         },
         "strike": {
-          "invalidDamageType": "Typ obrażeń broni jest ustawiony na Nieokreślone, co jest nieprawidłowym typem obrażeń dla celów Wykorzystania Podatności. Podatność nie zostanie zastosowana."
+          "invalidDamageType": "Broń zadaje obrażenia bez określonego typu. Wykorzystanie Podatności wymaga określonego typu obrażeń, więc podatność nie zostanie zastosowana."
         },
         "mortalWeakness": {
-          "noWeakness": "Ta istota nie ma żadnych słabości, przeciwko którym można by wykorzystać Śmiertelną Słabość."
+          "noWeakness": "Ta istota nie ma podatności, którą można wykorzystać za pomocą Śmiertelnej Słabości."
         },
         "rootToLife": {
           "noAbility": "Wybrany aktor nie ma Korzeni Życia",
           "selectOne": "Wybierz tylko jeden cel dla Korzeni Życia",
           "notDying": "Cel nie umiera"
         },
-        "noToken": "Nie wybrano żadnego tokena.",
+        "noToken": "Nie zaznaczono tokenu.",
         "intensifyImplement": {
-          "invalid": "Umiejętność Intensyfikacji wybranego utensylium nie jest obecnie obsługiwana w PF2e Exploit Vulnerability.",
-          "noIntensify": "Nie posiadasz zdolności Zwiększenie Podatności. Sprawdź swoją kartę, aby upewnić się, że posiadasz Zwiększenie Podatności jako atut.",
-          "notHeld": "Aby korzystać ze zdolności Zwiększenie Podatności, musisz posiadać utensylium"
+          "invalid": "Moduł PF2e Exploit Vulnerability nie obsługuje jeszcze zdolności Wzmocnienie Utensylium dla wybranego utensylium.",
+          "noIntensify": "Nie masz zdolności Zwiększenie Podatności. Sprawdź, czy masz ten atut na karcie postaci.",
+          "notHeld": "Aby użyć Zwiększenia Podatności, musisz trzymać w ręku swoje utensylium"
         },
         "glimpseVulnerability": {
           "noGlimpseVulnerability": "Ten aktor nie ma zdolności Dostrzeżenie Słabości"
@@ -89,7 +94,7 @@
       },
       "info": {
         "recallKnowledge": {
-          "requestSent": "Przywołanie Wiedzy wysyła prośbę do MG"
+          "requestSent": "Wysłano do MG prośbę o test Przywołania Wiedzy"
         }
       }
     },
@@ -99,26 +104,26 @@
         "label": "Częstotliwość",
         "text": "raz na rundę"
       },
-      "flavor": "Przeszukujesz swoje doświadczenia i wiedzę, aby znaleźć coś, co może odstraszyć wroga. Wyciągasz ze swojej ezoteryki przedmiot o odpowiednich nadprzyrodzonych właściwościach, a następnie używasz swojego narzędzia, by rozniecić resztki jego mocy. Wybierz istotę, którą widzisz i spróbuj wykonać test Wiedzy Ezoterycznej ze standardowym ST dla jej poziomu, podczas gdy wyciągasz odpowiedni ezoteryczny przedmiot i używasz swojego utensylium, aby go wzmocnić. Zyskujesz następujące efekty do momentu ponownego Wykorzystania Podatności.",
+      "flavor": "Sięgasz do swojej wiedzy i doświadczenia, by znaleźć coś, co odstraszy przeciwnika. Spośród ezoterycznych drobiazgów wyciągasz przedmiot o odpowiednich nadprzyrodzonych właściwościach i za pomocą utensylium rozniecasz tlącą się w nim moc. Wybierz widoczną dla siebie istotę. Wyciągając odpowiedni przedmiot i wzmacniając go utensylium, wykonaj test Wiedzy Ezoterycznej o standardowym ST dla poziomu tej istoty. Poniższe efekty utrzymują się do ponownego użycia Wykorzystania Podatności.",
       "requirements": {
         "label": "Wymagania",
         "text": "Trzymasz w ręku utensylium"
       },
       "dialog": {
         "prompt": "Wybierz podatność, którą chcesz wykorzystać.",
-        "paBonusLabel": "Premia do obrażeń od Osobistej Antytezy: ",
+        "paBonusLabel": "Dodatkowe obrażenia z Osobistej Antytezy: ",
         "weaknessLabel": "Podatności: ",
         "resistanceLabel": "Odporności: ",
         "immunityLabel": "Niewrażliwości: ",
         "except": "z wyjątkiem: ",
         "doublevs": "Podwójne przeciw: ",
-        "highestWeaknessLabel": "Największa Podatność"
+        "highestWeaknessLabel": "Największa podatność"
       },
       "degreeOfSuccess": {
-        "criticalSuccess": "Zapamiętujesz słabe punkty stworzenia, a gdy wzmacniasz swoje umiejętności ezoteryczne, masz przebłysk wglądu, który daje ci jeszcze więcej wiedzy o stworzeniu. Poznajesz wszystkie odporności, podatności i niewrażliwości danej istoty, w tym ich wartości oraz wszelkie nietypowe słabości i podatności, np. jakie zaklęcia przejdą przez antymagię golema. Możesz wykorzystać śmiertelną słabość lub osobistą antytezę stworzenia (patrz poniżej). Ataki bez broni i z bronią przeciwko stworzeniu również stają się magiczne, jeśli wcześniej nie były.",
-        "success": "Przypominasz sobie ważny fakt o stworzeniu, ucząc się jego największej podatności (lub jednej z największych podatności, jeśli ma kilka o tej samej wartości), ale nie innych podatności, odporności lub niewrażliwości. Możesz wykorzystać śmiertelną słabość lub osobistą antytezę danej istoty. Ataki bez broni i z bronią przeciwko tej istocie również stają się magiczne, jeśli wcześniej nie były.",
-        "failure": "Jeśli nie uda ci się przypomnieć sobie istotnej podatności tej istoty, zamiast tego spróbujesz wykorzystać bardziej osobisty słaby punkt. Możesz wykorzystać tylko osobistą antytezę danej istoty. Twoje ataki bez broni i z bronią przeciwko tej istocie również stają się magiczne, o ile wcześniej takie nie były.",
-        "criticalFailure": "Nie pamiętasz, jakiego przedmiotu użyć i rozpraszasz się, grzebiąc w swojej ezoteryce. Stajesz się Odsłonięty aż do początku swojej następnej tury."
+        "criticalSuccess": "Przypominasz sobie słabe punkty istoty. Gdy wzmacniasz ezoteryczny przedmiot, przebłysk intuicji pozwala Ci dowiedzieć się o niej jeszcze więcej. Poznajesz wszystkie jej odporności, podatności i niewrażliwości, w tym wartości odporności i podatności oraz wszelkie nietypowe słabości, np. które zaklęcia przenikają antymagię golema. Możesz wykorzystać Śmiertelną Słabość albo Osobistą Antytezę (patrz poniżej). Twoje ataki bronią i bez broni przeciw tej istocie stają się magiczne, o ile jeszcze takie nie były.",
+        "success": "Przypominasz sobie ważny fakt o istocie. Poznajesz jej największą podatność (lub jedną z największych, jeśli kilka ma tę samą wartość). Pozostałe podatności, odporności i niewrażliwości pozostają nieznane. Możesz wykorzystać Śmiertelną Słabość albo Osobistą Antytezę. Twoje ataki bronią i bez broni przeciw tej istocie stają się magiczne, o ile jeszcze takie nie były.",
+        "failure": "Nie udaje Ci się przypomnieć sobie istotnej słabości przeciwnika, więc szukasz bardziej osobistego słabego punktu. Możesz wykorzystać wyłącznie Osobistą Antytezę. Twoje ataki bronią i bez broni przeciw tej istocie stają się magiczne, o ile jeszcze takie nie były.",
+        "criticalFailure": "Nie pamiętasz, którego przedmiotu użyć. Przeszukiwanie ezoterycznych drobiazgów rozprasza Cię. Do początku swojej następnej tury masz stan Odsłonięty."
       }
     },
     "personalAntithesis": {
@@ -131,35 +136,35 @@
       "name": "Złamana Obrona (Breached Defenses)",
       "bypassableLabel": "Najwyższa możliwa do ominięcia odporność: ",
       "bypassLine": "{type}, ominięty przez {exception}",
-      "bypassedBy": "ominięty przez"
+      "bypassedBy": "omijana przez"
     },
     "esotericWarden": {
       "name": "Ezoteryczny Strażnik (Esoteric Warden)",
-      "flavor": "Kiedy pomyślnie zastosujesz antytetyczny materiał przeciwko stworzeniu, zabezpieczasz się również przed jego kolejnymi atakami. Gdy powiedzie ci się test na Wykorzystanie Podatności, zyskujesz premię +1 do swojego KP przeciwko następnemu atakowi istoty i premię +1 do następnego rzutu obronnego przeciwko tej istocie; jeśli powiedzie ci się krytycznie, premie te wynoszą +2. Możesz uzyskać te bonusy tylko raz dziennie przeciwko konkretnej istocie, a korzyść kończy się, jeśli ponownie Wykorzystasz Podatność.",
+      "flavor": "Gdy skutecznie używasz przeciw istocie materiału stanowiącego jej antytezę, chronisz się też przed jej kolejnymi atakami. Sukces w teście Wykorzystania Podatności daje Ci premię statusową +1 do KP przeciw następnemu atakowi tej istoty i premię statusową +1 do następnego rzutu obronnego przeciw niej. Przy krytycznym sukcesie obie premie wynoszą +2. Przeciw danej istocie możesz uzyskać te premie tylko raz dziennie. Efekt wygasa, gdy ponownie użyjesz Wykorzystania Podatności.",
       "effect": {
         "name": "Efekt Ezoterycznego Strażnika"
       }
     },
     "diverseLore": {
       "name": "Rozległa Wiedza (Diverse Lore)",
-      "flavor": "Gdy uda ci się wykonać test Wykorzystania Podatności, porównaj wynik swojego testu Wiedzy Ezoterycznej ze ST do Przywołania Wiedzy dla tej istoty; jeśli liczba ta byłaby sukcesem lub sukcesem krytycznym, zdobywasz informacje tak, jakby udało ci się wykonać test Przywołania Wiedzy. ",
-      "recallKnowledgeNote": "Wędrowne studia bohatera oznaczają, że słyszał on plotki lub teorie na niemal każdy temat... choć trzeba przyznać, że ich źródła nie zawsze są najbardziej wiarygodne. Postać może przyjąć karę -2 do testu Przywoływania Wiedzy z Wiedzą Ezoteryczną, aby przywołać wiedzę na dowolny temat, nie tylko na tematy dostępne dla Wiedzy Ezoterycznej.",
+      "flavor": "Po sukcesie w teście Wykorzystania Podatności porównaj wynik testu Wiedzy Ezoterycznej ze ST Przywołania Wiedzy o tej istocie. Jeśli wynik wystarczyłby do uzyskania sukcesu lub krytycznego sukcesu, otrzymujesz informacje jak przy sukcesie w teście Przywołania Wiedzy. ",
+      "recallKnowledgeNote": "Podczas wędrówek postać poznała pogłoski i teorie na niemal każdy temat… choć ich źródła nie zawsze są wiarygodne. Przyjmując karę −2 do testu Przywołania Wiedzy z użyciem Wiedzy Ezoterycznej, może przywołać informacje na dowolny temat, także spoza zwykłego zakresu tej umiejętności.",
       "penalty": "Kara Rozległej Wiedzy"
     },
     "sharedWarding": {
       "name": "Współdzielona Ochrona (Shared Warding)",
-      "flavor": "Chronisz swoich sojuszników przed atakami wrogów za każdym razem, gdy sam stosujesz te zabezpieczenia. Kiedy zyskujesz premię do KP i rzutów obronnych dzięki Ezoterycznemu Strażnikowi, możesz przyznać tę samą premię wszystkim sojusznikom w promieniu 30 stóp.",
-      "prompt": "Czy chcesz zastosować efekt Ezoteryczny Strażnik na wszystkich sojusznikach w promieniu 30 stóp?"
+      "flavor": "Gdy chronisz się przed atakami wrogów, możesz też osłonić sojuszników. Kiedy Ezoteryczny Strażnik daje Ci premię statusową do KP i rzutów obronnych, możesz przyznać taką samą premię wszystkim sojusznikom w promieniu 30 stóp.",
+      "prompt": "Czy objąć działaniem Ezoterycznego Strażnika wszystkich sojuszników w promieniu 30 stóp?"
     },
     "shareWeakness": {
       "name": "Współdzielenie Podatności (Share Weakness)",
-      "prompt": "Wybierz sojusznika, z którym podzielisz się efektem Śmiertelna Słabość.",
-      "flavor": "Wybierasz przedmiot ze swojej ezoteryki, który ma dla ciebie dużą wartość osobistą, taki jak medalion lub cenny pierścień, i przekazujesz go sojusznikowi, tworząc osobistą więź, która pozwala sojusznikowi wpływać na wroga tak, jakby był tobą. Ataki sojusznika wykorzystują osłabienie wynikające z twojej Śmiertelnej Słabości w taki sam sposób, jak twoje ataki. Ta korzyść kończy się wraz z wygaśnięciem twojej zdolności Wykorzystaj Podatność lub gdy ponownie użyjesz Współdzielenia Podatności."
+      "prompt": "Wybierz sojusznika, z którym podzielisz się efektem Śmiertelnej Słabości.",
+      "flavor": "Wybierasz spośród ezoterycznych drobiazgów przedmiot o dużej wartości osobistej, np. medalion lub cenny pierścień. Przekazujesz go sojusznikowi i tworzysz więź, dzięki której może on oddziaływać na wroga tak jak Ty. Ataki sojusznika wykorzystują podatność wynikającą ze Śmiertelnej Słabości tak samo jak Twoje ataki. Korzyść wygasa wraz z Wykorzystaniem Podatności lub gdy ponownie użyjesz Współdzielenia Podatności."
     },
     "ubiquitousWeakness": {
       "name": "Wszechobecna Podatność (Ubiquitous Weakness)",
-      "flavor": "Pielęgnujesz więzi ze swoimi towarzyszami, dzięki czemu możesz dzielić się korzyściami płynącymi z ezoteryki. Kiedy używasz opcji Wykorzystaj Podatność i wybierasz śmiertelną słabość, możesz wybrać dowolną liczbę sojuszników w promieniu 30 stóp od ciebie. Ich Ataki nakładają osłabienie wynikające ze śmiertelnej słabości w taki sam sposób, jak twoje Ataki. Ta korzyść kończy się, gdy przestajesz korzystać z efektu Wykorzystaj Podatność. Ponieważ efekt ten zależy od magicznego wzmocnienia twojej więzi z sojusznikami, tylko sojusznicy, z którymi nawiązałeś relację w ciągu jednego lub więcej dni, otrzymują tę korzyść.",
-      "prompt": "Czy chcesz zastosować efekt Śmiertelnej Słabości na wszystkich sojusznikach w promieniu 30 stóp?"
+      "flavor": "Dzięki więziom z towarzyszami możesz dzielić się z nimi mocą swoich ezoterycznych przedmiotów. Gdy używasz Wykorzystania Podatności i wybierasz Śmiertelną Słabość, wskaż dowolną liczbę sojuszników w promieniu 30 stóp. Ich ataki wykorzystują podatność wynikającą ze Śmiertelnej Słabości tak samo jak Twoje ataki. Korzyść wygasa wraz z Wykorzystaniem Podatności. Efekt polega na magicznym wzmocnieniu więzi, dlatego działa tylko na sojuszników, z którymi więź kształtowała się przez co najmniej jeden dzień.",
+      "prompt": "Czy objąć działaniem Śmiertelnej Słabości wszystkich sojuszników w promieniu 30 stóp?"
     },
     "twinWeakness": {
       "chatCardHeader": "Obrażenia: Bliźniacza Podatność",
@@ -172,23 +177,23 @@
       "cancel": "Anuluj",
       "none": "brak",
       "amuletsAbeyance": {
-        "description": "Siłą prezentujesz swój amulet, aby odwrócić od siebie obrażenia. Ty lub sojusznik znajdujący się w promieniu 15 stóp zyskujecie odporność na wszystkie obrażenia przeciwko obrażeniom wyzwalającym. Odporność jest równa 2 + twój poziom.",
+        "description": "Zdecydowanym gestem unosisz amulet, by odeprzeć zagrożenie. Ty lub wskazany sojusznik w promieniu 15 stóp zyskujecie odporność na wszystkie typy obrażeń, które wywołały reakcję. Wartość odporności wynosi 2 + Twój poziom.",
         "name": "Powstrzymanie Amuletem",
-        "resistanceValueLabel": "Wartość odporności Powstrzymania:",
-        "allTriggeringDamage": "do wszystkich wyzwalających obrażeń",
+        "resistanceValueLabel": "Wartość odporności z Powstrzymania Amuletem:",
+        "allTriggeringDamage": "na wszystkie obrażenia, które wywołały reakcję",
         "adeptBenefitLabel": "Korzyść Adepta",
-        "lingeringResistanceValue": "Utrzymująca się wartość odporności:",
+        "lingeringResistanceValue": "Wartość utrzymującej się odporności:",
         "paragonBenefitLabel": "Korzyść Mistrza",
-        "selectAllies": "Kliknij ikonę, aby wybrać, kto powinien skorzystać z Powstrzymania Amuletem",
+        "selectAllies": "Kliknij ikonę, aby wybrać, kto skorzysta z Powstrzymania Amuletem",
         "selectDamageType": "Wybierz typ obrażeń, aby zastosować utrzymującą się odporność:",
-        "noResistances": "Brak odporności na obrażenia, aby zastosować utrzymującą się odporność."
+        "noResistances": "Brak odporności na obrażenia, którą można przedłużyć."
       },
       "oneAction": "Jedna akcja",
       "twoAction": "Dwie akcje",
       "character": "Postać:",
       "target": "Cel:",
       "manageImplements": {
-        "dragItem": "Przeciągnij element tutaj, aby oznaczyć go jako utensylium.",
+        "dragItem": "Przeciągnij tu przedmiot, aby przypisać go jako utensylium.",
         "implement": "Utensylium"
       },
       "intensifyImplement": {
@@ -201,15 +206,15 @@
     },
     "dubiousKnowledge": {
       "degreeOfSuccess": {
-        "failure": "Gdy postać nie zaliczy (ale nie krytycznie) testu Przywołania Wiedzy przy użyciu dowolnej umiejętności, uczy się trochę prawdziwej wiedzy i trochę błędnej wiedzy, ale nie ma żadnego sposobu na rozróżnienie, która jest która."
+        "failure": "Jeśli test Przywołania Wiedzy z użyciem dowolnej umiejętności zakończy się zwykłą porażką, postać poznaje jedną prawdziwą i jedną błędną informację. Nie jest w stanie ich od siebie odróżnić. Zasada ta nie dotyczy krytycznej porażki."
       },
       "name": "Wątpliwa Wiedza"
     },
     "rootToLife": {
       "title": "Korzenie Życia",
-      "selectActionCount": "Wybierz, czy chcesz użyć jednej czy dwóch akcji.",
-      "outcome": "Istota nie jest już umierająca, a zamiast tego jest nieprzytomna i ma 0 Punktów Wytrzymałości:",
-      "twoActionOutcome": " Możesz wykonać płaskie testy, aby usunąć każde źródło obrażeń wpływające na cel."
+      "selectActionCount": "Wybierz wariant za jedną lub dwie akcje.",
+      "outcome": "Istota przestaje umierać i traci przytomność. Ma 0 punktów wytrzymałości:",
+      "twoActionOutcome": " Możesz wykonać osobny płaski test, aby usunąć każde ze źródeł obrażeń działających na cel."
     },
     "esotericLore": {
       "name": "Wiedza Ezoteryczna"
@@ -217,63 +222,120 @@
     "recallKnowledge": {
       "name": "Przywołanie Wiedzy",
       "dialog": {
-        "request": "Ktoś prosi o sprawdzenie wiedzy za pomocą umiejętności Wiedza Ezoteryczna.",
-        "featRefLabel": "Odniesienia do Akcji/Atutu:",
-        "dcRefLabel": "Odniesienia do ST:",
+        "request": "Ktoś prosi o test Przywołania Wiedzy z użyciem Wiedzy Ezoterycznej.",
+        "featRefLabel": "Odnośniki do akcji i atutów:",
+        "dcRefLabel": "Odnośniki do ST:",
         "rollSettings": "Ustawienia rzutu",
-        "targetTypeLabelDefault": "Nawiedzenie, Klątwa lub Stworzenie",
-        "targetTypeLabelDL": "Cokolwiek",
-        "rawDC": "Surowe ST (bez powyższych modyfikatorów):"
+        "targetTypeLabelDefault": "Nawiedzenie, klątwa lub istota",
+        "targetTypeLabelDL": "Dowolny temat",
+        "rawDC": "Bazowy ST (bez powyższych modyfikatorów):"
       },
       "degreeOfSuccess": {
-        "criticalSuccess": "Postać dokładnie przypomina sobie wiedzę i zyskuje dodatkowe informacje lub kontekst.",
-        "success": "Postać dokładnie przypomina sobie wiedzę lub zyskuje przydatną wskazówkę na temat swojej obecnej sytuacji.",
-        "criticalFailure": "Postać przypomina sobie nieprawidłowe informacje lub otrzymuje błędne lub mylące wskazówki."
+        "criticalSuccess": "Postać poprawnie przypomina sobie fakty i poznaje dodatkowe informacje lub kontekst.",
+        "success": "Postać poprawnie przypomina sobie fakty albo otrzymuje przydatną wskazówkę dotyczącą obecnej sytuacji.",
+        "criticalFailure": "Postać przypomina sobie błędne informacje lub otrzymuje nieprawdziwą bądź mylącą wskazówkę."
       },
       "esotericKnowledgeLabel": "Przywołanie Wiedzy Ezoterycznej:"
     },
     "manageImplements": {
       "implementHeader": "Utensylia Taumaturga",
-      "manageImplementsButton": "Zarządzaj Utensyliami",
-      "clearImplementsButton": "Wyczyść wszystkie utensylia"
+      "manageImplementsButton": "Zarządzaj utensyliami",
+      "clearImplementsButton": "Usuń wszystkie przypisania utensyliów",
+      "dialog": {
+        "header": "Zarządzaj utensyliami",
+        "confirmButton": "Zatwierdź zmiany",
+        "cancelButton": "Anuluj zmiany"
+      }
     },
     "targetManagement": {
-      "evActive": "EV Aktywne:",
-      "evMode": "Tryb EV:",
-      "evPrimaryTargetButton": "Cel główny EV",
-      "active": "Aktywny",
-      "inactive": "Nieaktywny",
-      "notOnScene": "Główny cel EV nie znajduje się na bieżącej scenie"
+      "evActive": "Wykorzystanie Podatności aktywne:",
+      "evMode": "Tryb Wykorzystania Podatności:",
+      "evPrimaryTargetButton": "Wskaż główny cel Wykorzystania Podatności",
+      "active": "Aktywne",
+      "inactive": "Nieaktywne",
+      "notOnScene": "Na bieżącej scenie nie ma głównego celu Wykorzystania Podatności"
     },
     "implements": {
       "regalia": {
-        "frightenedReminder": "Zmniejsza stan przerażenia o 1 dzięki aurze Insygni Taumaturga."
+        "frightenedReminder": "Zmniejsz wartość przerażenia o 1 dzięki aurze Insygniów Taumaturga.",
+        "ruleElements": {
+          "initiate": "Insygnia – nowicjusz",
+          "adept": "Insygnia – adept",
+          "auraInitiate": "Aura Insygniów – nowicjusz",
+          "auraAdept": "Aura Insygniów – adept",
+          "auraParagon": "Aura Insygniów – mistrz"
+        }
       },
       "weapon": {
         "implementsInterruption": {
           "title": {
-            "success": "Broń: Przerwanie utensylium",
-            "failure": "Porażka w przerwaniu utensylium"
+            "success": "Broń: Przerwanie Utensylium",
+            "failure": "Porażka Przerwania Utensylium"
           },
           "text": {
-            "success": "Zakłócasz działanie wyzwalające.",
+            "success": "Przerywasz akcję, która wywołała reakcję.",
             "failure": "Zadajesz obrażenia celowi: "
-          }
+          },
+          "label": "Atak w ramach Przerwania Utensylium"
         }
       },
       "chalice": {
         "drink": {
           "dialog": {
-            "choose": "Wybierz Łyk z Kielicha lub Opróżnij Kielich. Wybierz sąsiadującego sojusznika, aby podać mu płyn, lub nie wybieraj żadnych tokenów, aby samemu napić się płynu.",
-            "cooldown": "Czas odnowienia uzupełnienia kielicha: ",
+            "choose": "Wybierz „Łyk z Kielicha” lub „Opróżnij Kielich”. Wskaż sąsiadującego sojusznika, aby podać mu płyn. Aby wypić płyn samodzielnie, nie wskazuj żadnego tokenu.",
+            "cooldown": "Czas do ponownego napełnienia Kielicha: ",
             "title": "Wypij z Kielicha"
           },
           "chat": {
-            "reduceStunned": "Zmniejsza wartość stanu ogłuszenia, jeśli ma on wartość, ale nie czas trwania. Możesz także zmniejszyć stan wysączenia o 1 raz dziennie, gdy pijesz z kielicha.",
-            "counteract": "Rzuć testem przeciwdziałania przeciwko każdej truciźnie, chorobie i klątwie wpływającej na pijącego.",
-            "counteractLevel": "Poziom przeciwdziałania Kielichowi:"
+            "reduceStunned": "Zmniejsz wartość ogłuszenia, jeśli ten stan ma wartość liczbową zamiast czasu trwania. Raz dziennie podczas picia z Kielicha możesz też zmniejszyć wartość wysączenia o 1.",
+            "counteract": "Wykonaj osobny test przeciwdziałania dla każdej trucizny, choroby i klątwy działającej na pijącego.",
+            "counteractLevel": "Poziom przeciwdziałania Kielicha:"
           }
         }
+      },
+      "amulet": {
+        "abeyance": {
+          "button": {
+            "label": "Użyj Powstrzymania Amuletem",
+            "title": "Reakcja Powstrzymanie Amuletem"
+          },
+          "dialog": {
+            "title": "Powstrzymanie Amuletem"
+          }
+        }
+      },
+      "lantern": {
+        "ruleElements": {
+          "light": "Światło Latarni",
+          "brightLight": "Wskaźnik jasnego światła",
+          "isLit": "Zapalona Latarnia",
+          "inLight": "W świetle Latarni"
+        }
+      },
+      "tome": {
+        "ruleElements": {
+          "recallKnowledge": "Księga – Przywołanie Wiedzy",
+          "recallKnowledgeParagon": "Księga – Przywołanie Wiedzy mistrza",
+          "recallKnowledgeAdeptSuccess": "Księga – sukces adepta w teście Przywołania Wiedzy",
+          "esotericLoreInitiative": "Księga – inicjatywa mistrza z użyciem Wiedzy Ezoterycznej",
+          "dailyPreparationFirstSkill": "Biegłość w pierwszej umiejętności",
+          "dailyPreparationSecondSkill": "Biegłość w drugiej umiejętności"
+        },
+        "dailyPreparationDialog": {
+          "title": "Codzienne przygotowanie Księgi",
+          "prompt": "Czy chcesz zmienić umiejętności zapewniane przez Księgę?",
+          "warningNoTome": "Nie przypisano żadnego przedmiotu do Księgi."
+        },
+        "intensifyFlavor": "<strong>Zwiększenie Podatności: Księga.</strong><br>Moc Księgi pozwala odczytać obecną sytuację istoty i zapisać nawet jej przyszłe działania. Gdy używasz Zwiększenia Podatności, rzuć k20 i zachowaj wynik. Do początku swojej następnej tury możesz w dowolnej chwili użyć zachowanego wyniku zamiast ponownego rzutu k20 podczas ataku na cel Wykorzystania Podatności. Jest to efekt szczęścia.",
+        "applyRecallKnowledgeResultButton": "Zastosuj wynik adepta Księgi"
+      }
+    },
+    "divineDisharmony": {
+      "name": "Boski Dysonans",
+      "flavor": "Ze zbioru religijnych drobiazgów wyciągasz dwa przeciwstawne święte przedmioty, na przykład symbole wrogich sobie bóstw. Zestawiasz je ze sobą, wywołując dysonans boskich energii, który szczególnie rozprasza osoby wierzące. Wybierz widoczną dla siebie istotę w odległości do 60 stóp. Wykonaj test Oszustwa lub Zastraszania przeciwko jej ST Woli i zastosuj odpowiedni wynik poniżej. Jeśli istota jest szczególnie oddana bóstwu (np. kapłan, niebianin, monitor, czart lub inna istota używająca boskich zaklęć), zyskujesz premię okolicznościową +2 do testu umiejętności. MG może uznać, że zdolność nie działa na istoty gardzące wszystkimi bóstwami, takie jak alghollthu.",
+      "degreeOfSuccess": {
+        "criticalSuccess": "<strong>Krytyczny sukces</strong> Do końca Twojej następnej tury istota ma stan Odsłonięty wobec Twoich ataków. @UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.1Qg5deHGd0ou1EWY]{Efekt: Boski Dysonans (krytyczny sukces)}",
+        "success": "<strong>Sukces</strong> Do końca Twojej bieżącej tury istota ma stan Odsłonięty wobec Twoich ataków. @UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.lrc7YZ0FrfbljICC]{Efekt: Boski Dysonans}"
       }
     }
   }
